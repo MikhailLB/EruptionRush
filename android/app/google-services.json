@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "669572781113",
+    "project_id": "eruptionrush",
+    "storage_bucket": "eruptionrush.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:669572781113:android:3af136a76acf827e8de9e8",
+        "android_client_info": {
+          "package_name": "com.warsrupt.eruptioncrush"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRR8MMeq9wBvNvnsnkYVMIVKGgfbe_994"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
